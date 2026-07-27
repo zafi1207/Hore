@@ -1,0 +1,6 @@
+{
+  "name": "HORE",
+  "description": "Aplikasi PWA Posis, Manajemen Bisnis Salad Buah, HPP & AI Assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
